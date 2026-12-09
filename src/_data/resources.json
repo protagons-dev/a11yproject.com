@@ -1803,6 +1803,12 @@
 			"url": "https://pragmaticaccess.com/articles/2019-05-30-pdf-accessibility-introduction"
 		},
 		{
+			"title": "Reading a PDF table with grouped headers",
+			"description": "Compare a community garden schedule in its original PDF, a tagged PDF and an HTML table. Trace the number 12 to the class, season and column heading that explain what it counts.",
+			"additional": "PDF Hound",
+			"url": "https://pdfhound.com/examples/complex-table"
+		},
+		{
 			"title": "WebAIM: PDF Accessibility",
 			"description": "Defining Acrobat PDF accessibility.",
 			"additional": "WebAIM",
